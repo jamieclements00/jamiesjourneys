@@ -135,6 +135,13 @@
     <h2 class="section-title">Latest Posts</h2>
     <div class="section-rule"></div>
     <ul class="post-list">
+      <a class="post-item" href="/yerevan">
+        <div class="post-item-left">
+          <span class="post-item-country">Armenia</span>
+          <span class="post-title">Yerevan</span>
+        </div>
+        <span class="post-date">(May-26)</span>
+      </a>
       <a class="post-item" href="/chernobyl">
         <div class="post-item-left">
           <span class="post-item-country">Belarus</span>
@@ -146,13 +153,6 @@
         <div class="post-item-left">
           <span class="post-item-country">Belarus</span>
           <span class="post-title">Brest</span>
-        </div>
-        <span class="post-date">(Apr-26)</span>
-      </a>
-      <a class="post-item" href="/jewish-minsk">
-        <div class="post-item-left">
-          <span class="post-item-country">Belarus</span>
-          <span class="post-title">Jewish Minsk</span>
         </div>
         <span class="post-date">(Apr-26)</span>
       </a>
@@ -278,12 +278,13 @@ const WRITTEN = {
   250:{name:"France",region:"Western Europe",centroid:[2.2,46.6],posts:[
     {title:"Jewish Paris",date:"Apr-26",url:"/jewish-paris"}
   ]},
+  51:{name:"Armenia",region:"Caucasus",centroid:[45.0,40.2],posts:[{title:"Yerevan",date:"May-26",url:"/yerevan"}]},
   31:{name:"Azerbaijan",region:"Caucasus",centroid:[47.6,40.1],posts:[{title:"Baku",date:"Apr-26",url:"/baku"}]},
   112:{name:"Belarus",region:"Eastern Europe",centroid:[28.0,53.5],posts:[{title:"Chernobyl",date:"Apr-26",url:"/chernobyl"},{title:"Brest",date:"Apr-26",url:"/brest"},{title:"Jewish Minsk",date:"Apr-26",url:"/jewish-minsk"},{title:"Minsk",date:"Apr-26",url:"/minsk"}]},
   643:{name:"Russia",region:"Caucasus",centroid:[43.0,43.5],posts:[{title:"Dagestan",date:"Apr-26",url:"/dagestan"},{title:"Chechnya",date:"Apr-26",url:"/chechnya"},{title:"Ingushetia",date:"Apr-26",url:"/ingushetia"},{title:"North Ossetia",date:"Apr-26",url:"/north-ossetia"},{title:"South Ossetia",date:"Apr-26",url:"/south-ossetia"},{title:"Abkhazia",date:"Apr-26",url:"/abkhazia"}]}
 };
 
-const VISITED = new Set([40,191,196,203,246,276,300,348,380,440,504,528,620,642,724,752,756,792,804,818,400,458,702,124,484,796,51,268,275,784]);
+const VISITED = new Set([40,191,196,203,246,276,300,348,380,440,504,528,620,642,724,752,756,792,804,818,400,458,702,124,484,796,268,275,784]);
 
 const NAMES = {
   40:"Austria",191:"Croatia",196:"Cyprus",203:"Czech Republic",246:"Finland",
@@ -291,7 +292,7 @@ const NAMES = {
   504:"Morocco",528:"Netherlands",620:"Portugal",642:"Romania",724:"Spain",
   752:"Sweden",756:"Switzerland",792:"Turkey",804:"Ukraine",818:"Egypt",
   400:"Jordan",458:"Malaysia",702:"Singapore",124:"Canada",484:"Mexico",
-  796:"Turks & Caicos",51:"Armenia",268:"Georgia",275:"Palestine",784:"UAE"
+  796:"Turks & Caicos",268:"Georgia",275:"Palestine",784:"UAE"
 };
 
 const tooltip = document.getElementById("tooltip");
